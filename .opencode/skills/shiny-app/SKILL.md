@@ -123,6 +123,7 @@ test_that("filter module keeps only the chosen species", {
 | `build-shiny-module` | module pairs, `NS()`, reactive return values | agent-almanac |
 | `shiny-bslib` | page layouts, cards, value boxes, inputs | posit-dev |
 | `shiny-bslib-theming` | `bs_theme()`, dark mode, brand.yml | posit-dev |
+| `shiny-reactivity` | reactive graph, `observe*()`, `bindEvent()`, `req()`, reactlog | posit-dev (PR) |
 | `shiny-r-optimize` | slow app, caching, async | posit-dev |
 | `write-roxygen-docs` | roxygen2 tags for exported functions | agent-almanac |
 | `r-rig` | running R code and the project library | Local |
