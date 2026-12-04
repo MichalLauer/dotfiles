@@ -9,6 +9,7 @@ description: Standards for tools mdformat, R (e.g. air) and Python (e.g. ruff, t
 - If it exists, try to merge it.
 - If there are conflicts, ask user.
 - If the tools are not available, install them into global `uv` tools.
+- After preparing the config, tell the user how to run the tool.
 
 # mdformat
 
