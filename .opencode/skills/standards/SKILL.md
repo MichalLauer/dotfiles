@@ -13,7 +13,7 @@ description: Standards for tools mdformat, R (e.g. air) and Python (e.g. ruff, t
 # mdformat
 
 - Formats markdown (`.md`) files.
-- Needs python mdformat mdformat-gfm mdformat-myst
+- Needs python tools: `mdformat` `mdformat-gfm` `mdformat-myst`
 
 ## Config file
 
@@ -29,4 +29,27 @@ uv tool install mdformat --with mdformat-gfm --with mdformat-myst
 
 ```bash
 mdformat <file1.md> <file2.md>
+mdformat <folder/*>
+```
+
+# air
+
+- Formats R script (`.R`) files.
+- Needs python tool: `air-formatter`
+
+## Config file
+
+- The config file is located in [assets/.air.toml](assets/.air.toml)
+
+## Installation
+
+```bash
+uv tool install air-formatter
+```
+
+## Usage
+
+```bash
+air format <file1.R> <file2.R>
+air format <folder/*>
 ```
