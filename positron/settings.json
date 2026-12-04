@@ -25,7 +25,7 @@
 		"renv.lock": "json"
 	},
 	"update.mode": "start",
-	"diffEditor.ignoreTrimWhitespace": true,
+	"diffEditor.ignoreTrimWhitespace": false,
 	"extensions.allowed": {
 		"ms-toolsai.vscode-jupyter-cell-tags": false,
 		"ms-toolsai.jupyter-keymap": false,
@@ -87,4 +87,5 @@
 		"https://models.dev": true,
 		"https://opencode.ai": true
 	},
+	"workbench.startupEditor": "none"
 }
